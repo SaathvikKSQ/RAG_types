@@ -1,0 +1,68 @@
+# =============================================
+# Python
+# =============================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+.eggs/
+build/
+dist/
+*.h5
+*.pkl
+*.pickle
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# =============================================
+# Environment / Secrets
+# =============================================
+.env
+.env.*
+!.env.example
+*.env
+
+# =============================================
+# Generated vector store (FAISS) assets
+# =============================================
+vectorstore/
+backend/vectorstore/index.faiss
+backend/vectorstore/index.pkl
+backend/vectorstore/*.faiss
+backend/vectorstore/*.pkl
+
+# =============================================
+# Logs
+# =============================================
+*.log
+uvicorn.log
+
+# =============================================
+# Tooling
+# =============================================
+.qodo/
+.dccache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# =============================================
+# IDE / Editor
+# =============================================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =============================================
+# OS
+# =============================================
+.DS_Store
+Thumbs.db
